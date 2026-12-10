@@ -1,19 +1,19 @@
-# ⚔️ Duels Wiki
+# Duels Wiki
 
 > 1v1, ranked, party and team duels with kits, arenas, automatic arena regeneration and replays!
 
-[🏠 Home](Home) | [⚙️ Configuration](Configuration) | [📜 Commands](Commands) | [🔑 Permissions](Permissions) | [🔄 Placeholders](Placeholders) | [🏟️ Arenas](Arenas) | [🎒 Kits](Kits) | [📋 Menus](Menu-Overview)
+[Home](Home) | [Configuration](Configuration) | [Commands](Commands) | [Permissions](Permissions) | [Placeholders](Placeholders) | [Arenas](Arenas) | [Kits](Kits) | [Menus](Menu-Overview)
 
 ---
 
-## 🌟 Overview
+## Overview
 
 **Duels** adds a complete PvP duel system to your Minecraft server.  
 Players challenge each other, join unranked or ranked queues, fight in parties, watch running matches and rewatch their fights as replays. Everything is set up in-game through menus.
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 | Dependency | Required | Notes |
 |---|---|---|
@@ -24,7 +24,7 @@ Players challenge each other, join unranked or ranked queues, fight in parties, 
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 1. Drop `Duels.jar` (and optionally `PacketEvents.jar`) into your `/plugins` folder
 2. Restart the server
@@ -35,39 +35,39 @@ Players challenge each other, join unranked or ranked queues, fight in parties, 
 
 ---
 
-## ✨ Features
+## Features
 
-- ⚔️ Duel requests with kit, arena and bet selection
-- 🏆 Unranked, ranked (ELO) and party queues
-- 👥 Built-in party system with party duels, party queue and party split, or support for the **Parties** plugin
-- 🎒 Kits with modes (Classic, Sumo, Boxing, Combo, Build UHC), rules, effects and block interaction settings
-- ✏️ Kit editor: players arrange their own kit layouts
-- 🏟️ Arenas with automatic regeneration after every match
-- 👁️ Spectator mode with teleport menu
-- 🎬 Replays of every match (with PacketEvents)
-- 📊 Statistics, match history and leaderboards (global and per kit)
-- 🎆 Fireworks, titles and sounds at the end of every match
-- 🔁 Rematch item after 1v1 matches
-- 🪧 Signs and lobby hotbar items
-- 📋 Scoreboard for matches, queues and the lobby
-- 🌍 Multi-language support (EN, DE)
-- 💾 SQLite, MySQL, MariaDB and YAML storage with migration
-- 🔌 PlaceholderAPI integration and a developer API
+- Duel requests with kit, arena and bet selection
+- Unranked, ranked (ELO) and party queues
+- Built-in party system with party duels, party queue and party split, or support for the **Parties** plugin
+- Kits with modes (Classic, Sumo, Boxing, Combo, Build UHC), rules, effects and block interaction settings
+- Kit editor: players arrange their own kit layouts
+- Arenas with automatic regeneration after every match
+- Spectator mode with teleport menu
+- Replays of every match (with PacketEvents)
+- Statistics, match history and leaderboards (global and per kit)
+- Fireworks, titles and sounds at the end of every match
+- Rematch item after 1v1 matches
+- Signs and lobby hotbar items
+- Scoreboard for matches, queues and the lobby
+- Multi-language support (EN, DE)
+- SQLite, MySQL, MariaDB and YAML storage with migration
+- PlaceholderAPI integration and a developer API
 
 ---
 
-## 🔧 Version Compatibility
+## Version Compatibility
 
 | Minecraft Version | Support |
 |---|---|
-| 1.20.5 – latest | ✅ Supported via version-specific platform modules |
-| 1.13.x – 1.20.4 | ✅ Supported |
-| 1.9.4 – 1.12.2 | ℹ️ Legacy support |
-| 1.8.8 | ℹ️ Legacy support |
+| 1.20.5 – latest | Supported via version-specific platform modules |
+| 1.13.x – 1.20.4 | Supported |
+| 1.9.4 – 1.12.2 | Legacy support |
+| 1.8.8 | Legacy support |
 
 ---
 
-## 🌍 Supported Languages
+## Supported Languages
 
 | Code | Language |
 |---|---|
@@ -78,38 +78,37 @@ You can add your own language by copying `messages/messages_en.yml` to `messages
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 ### Core
-- [⚙️ Configuration](Configuration) — Full config.yml reference
-- [💾 Storage and Migration](Storage-Migration) — Storage backends and migration
-- [📜 Commands](Commands) — All player & admin commands
-- [🔑 Permissions](Permissions) — All permission nodes
-- [🔄 Placeholders](Placeholders) — PlaceholderAPI integration
+- [Configuration](Configuration) — Full config.yml reference
+- [Storage and Migration](Storage-Migration) — Storage backends and migration
+- [Commands](Commands) — All player & admin commands
+- [Permissions](Permissions) — All permission nodes
+- [Placeholders](Placeholders) — PlaceholderAPI integration
 
 ### Setup
-- [🏟️ Arenas](Arenas) — Create and set up arenas
-- [🎒 Kits](Kits) — Create and configure kits
-- [📏 Kit Rules](Kit-Rules) — All kit rules and modes
-- [🪧 Signs and Lobby Items](Signs-Lobby-Items) — Signs and hotbar items
+- [Arenas](Arenas) — Create and set up arenas
+- [Kits](Kits) — Create and configure kits
+- [Kit Rules](Kit-Rules) — All kit rules and modes
+- [Signs and Lobby Items](Signs-Lobby-Items) — Signs and hotbar items
 
 ### Gameplay
-- [🏆 Queues and Ranked](Queues-Ranked) — Queues, ELO and matchmaking
-- [👥 Parties](Parties) — Party system and Parties plugin support
-- [👁️ Spectating](Spectating) — Watching running matches
-- [🎬 Replays](Replays) — Recording and watching replays
+- [Queues and Ranked](Queues-Ranked) — Queues, ELO and matchmaking
+- [Parties](Parties) — Party system and Parties plugin support
+- [Spectating](Spectating) — Watching running matches
+- [Replays](Replays) — Recording and watching replays
 
 ### Menus
-- [📋 Menu Overview](Menu-Overview) — All GUI menus
-- [🛠️ Settings](Settings) — Personal player settings
+- [Menu Overview](Menu-Overview) — All GUI menus
+- [Settings](Settings) — Personal player settings
 
 ### Developers
-- [🧩 Developer API](Developer-API) — API and events
+- [Developer API](Developer-API) — API and events
 
 ---
 
-## 🆘 Support
+## Support
 
-- 💬 Join the [Discord](https://discord.gg/7x2fzYKucZ) for help & bug reports
-- 🐛 **Do NOT report bugs as reviews on SpigotMC**
-- 📖 Check this wiki first before asking
+- Join the [Discord](https://discord.gg/7x2fzYKucZ) for help & bug reports
+- Check this wiki first before asking
